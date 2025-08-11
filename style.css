@@ -1,0 +1,28 @@
+body{
+    background-color:rgb(132, 38, 219);
+    background-image: url("modern.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+h1{
+    background-color: rgb(41, 226, 226);
+    border-radius:20px;
+    text-transform: capitalize;
+    text-shadow: 2px 2px 4px rgb(25, 25, 172);
+   
+}
+h3{
+    color: aliceblue;
+}
+img{
+    border-radius: 5px;
+}
+.para{
+    color: aliceblue;
+    font-size: large;
+    padding-left: 25%;
+    padding-right: 25%;
+    align-items: justify;
+
+}
